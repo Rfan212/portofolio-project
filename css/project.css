@@ -1,0 +1,108 @@
+:root {
+  --base-color: white;
+  --base-variant: #f5f3f3;
+  --text-color: #111528;
+  --secondary-text: #070b1d;
+}
+
+.darkmode {
+  --base-color: #070b1d;
+  --base-variant: #070b1d;
+  --text-color: #ffffff;
+  --secondary-text: #070b1d;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  font-style: normal;
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+
+.navbar {
+  background-color: var(--base-color);
+}
+
+.navbar a {
+  color: var(--text-color);
+}
+
+.drawer {
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+
+.btn-close {
+  background-color: var(--text-color);
+}
+
+.medsos a {
+  color: var(--secondary-text);
+}
+
+.footers {
+  background-color: var(--base-variant);
+}
+
+.carousel-item .card-body {
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+
+/* Darkmode */
+
+#theme-switch i:last-child {
+  display: none;
+}
+
+.darkmode #theme-switch i:first-child {
+  display: none;
+}
+
+.darkmode #theme-switch i:last-child {
+  display: block;
+}
+
+/* Darkmode End */
+
+.nav-item .nav-link:hover {
+  color: #8b5cf6;
+}
+
+#containerKartu {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+@media (max-width: 1260px) {
+  #containerKartu {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 925px) {
+  #containerKartu {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  #containerKartu {
+    grid-template-columns: repeat(1, 1fr);
+  }
+}
+
+@media (max-width: 686px) {
+  .drawer-body .nav {
+    margin-inline-start: 0;
+  }
+}

@@ -1,0 +1,174 @@
+:root {
+  --base-color: white;
+  --base-variant: #f5f3f3;
+  --text-color: #111528;
+  --secondary-text: #070b1d;
+}
+
+.darkmode {
+  --base-color: #070b1d;
+  --base-variant: #070b1d;
+  --text-color: #ffffff;
+  --secondary-text: #070b1d;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  font-style: normal;
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+
+.navbar {
+  background-color: var(--base-color);
+}
+
+.navbar a {
+  color: var(--text-color);
+}
+
+.drawer {
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+
+.btn-close {
+  background-color: var(--text-color);
+}
+
+.hero {
+  background-color: var(--base-variant);
+}
+
+.medsos a {
+  color: var(--secondary-text);
+}
+
+.footers {
+  background-color: var(--base-variant);
+}
+
+.carousel-item .card-body {
+  background-color: var(--base-color);
+  color: var(--text-color);
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.nav-item .nav-link:hover {
+  color: #8b5cf6;
+}
+
+/* Darkmode */
+
+#theme-switch i:last-child {
+  display: none;
+}
+
+.darkmode #theme-switch i:first-child {
+  display: none;
+}
+
+.darkmode #theme-switch i:last-child {
+  display: block;
+}
+
+/* Darkmode End */
+
+main .hero .hero-satu {
+  padding-right: 70px;
+}
+
+main .hero .hero-satu .hello {
+  height: 16px;
+  width: 16px;
+}
+
+.medsos i {
+  font-size: 20px;
+}
+
+#carouselExampleAutoplaying {
+  --bs-carousel-items: 3;
+  --bs-carousel-items-gap: 1rem;
+}
+
+.container-tech {
+  overflow-x: auto;
+}
+
+.container-tech::-webkit-scrollbar {
+  display: none;
+}
+
+.group {
+  display: flex;
+  gap: 1em;
+  animation: spin 6s infinite linear;
+  padding-right: 1em;
+}
+
+.tech-icon {
+  height: 9em;
+  flex: 0 0 9em;
+  padding: 1em;
+}
+
+@keyframes spin {
+  from {
+    translate: 0;
+  }
+  to {
+    translate: -100%;
+  }
+}
+
+.container-tech .tech-icon i {
+  font-size: 70px;
+}
+
+.wadah-contact p,
+h2 {
+  margin-bottom: 0;
+}
+
+.todo {
+  opacity: 0;
+  translate: -20%;
+  transition: 600ms ease;
+}
+
+.todo.show {
+  opacity: 1;
+  translate: 0;
+}
+
+@media (max-width: 910px) {
+  #carouselExampleAutoplaying {
+    --bs-carousel-items: 2;
+  }
+}
+
+@media (max-width: 686px) {
+  .drawer-body .nav {
+    margin-inline-start: 0;
+  }
+}
+
+@media (max-width: 650px) {
+  #carouselExampleAutoplaying {
+    --bs-carousel-items: 1;
+  }
+}
+
+@media (max-width: 455px) {
+  main .hero .hero-satu {
+    padding-right: 5px;
+  }
+}
