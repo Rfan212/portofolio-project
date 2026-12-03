@@ -1,4 +1,5 @@
 {
+  "cleanUrls": false,
   "rewrites": [
     {
       "source": "/",
@@ -9,7 +10,15 @@
       "destination": "/pages/items.html"
     },
     {
+      "source": "/items.html",
+      "destination": "/pages/items.html"
+    },
+    {
       "source": "/project",
+      "destination": "/pages/project.html"
+    },
+    {
+      "source": "/project.html",
       "destination": "/pages/project.html"
     }
   ]
