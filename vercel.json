@@ -3,6 +3,14 @@
     {
       "source": "/",
       "destination": "/pages/index.html"
+    },
+    {
+      "source": "/items",
+      "destination": "/pages/items.html"
+    },
+    {
+      "source": "/project",
+      "destination": "/pages/project.html"
     }
   ]
 }
