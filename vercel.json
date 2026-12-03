@@ -6,11 +6,11 @@
     },
     {
       "source": "/items",
-      "destination": "/pages/items"
+      "destination": "/pages/items.html"
     },
     {
       "source": "/project",
-      "destination": "/pages/project"
+      "destination": "/pages/project.html"
     }
   ]
 }
