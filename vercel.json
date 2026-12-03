@@ -1,8 +1,13 @@
 {
+  "cleanUrls": true,
   "rewrites": [
     {
       "source": "/",
-      "destination": "/html/index.html"
+      "destination": "/pages/index.html"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/pages/:path*"
     }
   ]
 }
